@@ -59,6 +59,51 @@
     "src": "assets/audio/I Rise.mp3"
   }
 ]
+    },
+    {
+      "id": "demo-5",
+      "title": "Secrets to Keep",
+      "artist": "PopWave Sessions",
+      "genre": "Dream pop",
+      "description": "Keep secrets ;)",
+      "sample": true,
+      "cover": "assets/covers/Secrets to Keep.png",  
+"tracks": [
+  {
+    "title": "Secrets to Keep",
+    "src": "assets/audio/Secrets to Keep.mp3"
+  }
+]
+    },
+    {
+      "id": "demo-6",
+      "title": "I Rise (remix)",
+      "artist": "PopWave Sessions",
+      "genre": "Dream pop",
+      "description": "I Rise is an emotional anthem about protecting the pure soul you were born with.",
+      "sample": true,
+      "cover": "assets/covers/I Rise_remix_cover.png",  
+"tracks": [
+  {
+    "title": "I Rise (remix)",
+    "src": "assets/audio/I Rise (remix).mp3"
+  }
+]
+    },
+    {
+      "id": "demo-7",
+      "title": "I Rise (cover)",
+      "artist": "PopWave Sessions",
+      "genre": "Dream pop",
+      "description": "I Rise is an emotional anthem about protecting the pure soul you were born with.",
+      "sample": true,
+      "cover": "assets/covers/I Rise Cover_cover.png",  
+"tracks": [
+  {
+    "title": "I Rise (cover)",
+    "src": "assets/audio/I Rise (cover).mp3"
+  }
+]
     }
   ]
 }
