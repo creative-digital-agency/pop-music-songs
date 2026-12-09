@@ -45,5 +45,20 @@
   }
 ]
     }
+    {
+      "id": "demo-4",
+      "title": "I Rise",
+      "artist": "PopWave Sessions",
+      "genre": "Dream pop",
+      "description": "I Rise is an emotional anthem about protecting the pure soul you were born with.",
+      "sample": true,
+      "cover": "assets/covers/I Rise_cover_main.png",  
+"tracks": [
+  {
+    "title": "Fighting on My Own - The Silent Battle",
+    "src": "assets/audio/I Rise.mp3"
+  }
+]
+    }
   ]
 }
