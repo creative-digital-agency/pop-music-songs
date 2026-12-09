@@ -77,21 +77,6 @@
     },
     {
       "id": "demo-6",
-      "title": "I Rise (remix)",
-      "artist": "PopWave Sessions",
-      "genre": "Dream pop",
-      "description": "I Rise is an emotional anthem about protecting the pure soul you were born with.",
-      "sample": true,
-      "cover": "assets/covers/I Rise_remix_cover.png",  
-"tracks": [
-  {
-    "title": "I Rise (remix)",
-    "src": "assets/audio/I Rise (remix).mp3"
-  }
-]
-    },
-    {
-      "id": "demo-7",
       "title": "I Rise (cover)",
       "artist": "PopWave Sessions",
       "genre": "Dream pop",
